@@ -1,3 +1,6 @@
+# Reset rank time
+scoreboard players set #rank_time timer_work 0
+
 # Check whether a personal best exists
 execute unless data storage skilltester:timers best.endfight run data modify entity @e[type=minecraft:text_display,tag=end_fight_rank_display,limit=1] text set value {"text":"UNRANKED","color":"gray","bold":true}
 execute unless data storage skilltester:timers best.endfight run data modify entity @e[type=minecraft:text_display,tag=end_fight_rank_display_2,limit=1] text set value {"text":"UNRANKED","color":"gray","bold":true}

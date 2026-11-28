@@ -1,3 +1,6 @@
+# Reset rank time
+scoreboard players set #rank_time timer_work 0
+
 # Read personal best
 execute if data storage skilltester:timers best.fastrun store result score #rank_time timer_work run data get storage skilltester:timers best.fastrun 1
 

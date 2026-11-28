@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:snowball,tag=!hotkeyused] at @s run function hotkey:snowball

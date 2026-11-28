@@ -1,3 +1,6 @@
+# Reset rank time
+scoreboard players set #rank_time timer_work 0
+
 # Copy the player's aim score
 execute store result score #rank_score timer_work run scoreboard players get @p aim_score
 

@@ -1,0 +1,14 @@
+# Setup blocks
+execute as @p run function hotkey:randomize
+
+# Remove items
+kill @e[type=item]
+
+# Give player kit
+execute as @p run function kit:give/hotkeying
+
+# TP player
+tp @p 75 118 -99 -180.0 90.0
+
+# Start timer
+execute as @p run function skilltester:timer/start {id:"hotkey"}

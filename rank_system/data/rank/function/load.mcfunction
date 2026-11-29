@@ -41,3 +41,6 @@
 
 # summon minecraft:text_display ~ ~ ~ {Tags:["hotkey_rank_display"],billboard:"fixed",text:{"text":"UNRANKED","color":"gray"},shadow:1b}
 # summon minecraft:text_display ~ ~ ~ {Tags:["hotkey_rank_display_2"],billboard:"fixed",text:{"text":"UNRANKED","color":"gray"},shadow:1b}
+
+# summon minecraft:text_display ~ ~ ~ {Tags:["gambling_rank_display"],billboard:"fixed",text:{"text":"UNRANKED","color":"gray"},shadow:1b}
+# summon minecraft:text_display ~ ~ ~ {Tags:["gambling_rank_display_2"],billboard:"fixed",text:{"text":"UNRANKED","color":"gray"},shadow:1b}

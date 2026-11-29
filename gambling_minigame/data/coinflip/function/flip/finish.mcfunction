@@ -31,5 +31,18 @@ execute if score #streak coin > #best_streak coin run scoreboard players operati
 # Update streak display
 data merge entity 68c5ec29-00e0-4b0a-b664-1d1be88fa036 {text:{"score":{"name":"#streak","objective":"coin"}}}
 
+execute as @p run function rank:aimtrainer
+execute as @p run function rank:bridge
+execute as @p run function rank:crafting
+execute as @p run function rank:endfight
+execute as @p run function rank:fastrun
+execute as @p run function rank:gambling
+execute as @p run function rank:hotkey
+execute as @p run function rank:memorization
+execute as @p run function rank:parkour
+execute as @p run function rank:portal
+execute as @p run function rank:pvpbot
+execute as @p run function rank:witherfight
+
 # Allow another flip
 scoreboard players set #busy coin 0

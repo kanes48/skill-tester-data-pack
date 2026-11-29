@@ -3,6 +3,7 @@ execute as @p run function hotkey:randomize
 
 # Remove items
 kill @e[type=item]
+kill @e[type=chicken]
 
 # Give player kit
 execute as @p run function kit:give/hotkeying

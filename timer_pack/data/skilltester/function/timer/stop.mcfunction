@@ -54,3 +54,16 @@ $execute if entity @s[tag=timer_active,tag=timer_id_$(id)] run scoreboard player
 
 tag @s remove timer_active
 $tag @s remove timer_id_$(id)
+
+
+execute as @p run function rank:aimtrainer
+execute as @p run function rank:bridge
+execute as @p run function rank:crafting
+execute as @p run function rank:fastrun
+execute as @p run function rank:gambling
+execute as @p run function rank:hotkey
+execute as @p run function rank:memorization
+execute as @p run function rank:parkour
+execute as @p run function rank:portal
+execute as @p run function rank:pvpbot
+execute as @p run function rank:witherfight

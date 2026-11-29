@@ -8,6 +8,12 @@ title @s title {"text":"TIME'S UP!","color":"gold","bold":true}
 # Display the final score.
 title @s subtitle [{"text":"Final score: ","color":"yellow"},{"score":{"name":"@s","objective":"aim_score"}}]
 
+# Check for a new best score
+execute if score @s aim_score > #best_score aim_data run title @s title {"text":"NEW HIGH SCORE!","color":"gold","bold":true}
+
+# Save the new best score only if it is higher
+execute if score @s aim_score > #best_score aim_data run scoreboard players operation #best_score aim_data = @s aim_score
+
 # Hide the timer.
 bossbar set aim:timer visible false
 
@@ -31,3 +37,16 @@ tag @s remove aim_player
 
 # Play a completion sound.
 playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1
+
+execute as @p run function rank:aimtrainer
+execute as @p run function rank:bridge
+execute as @p run function rank:crafting
+execute as @p run function rank:endfight
+execute as @p run function rank:fastrun
+execute as @p run function rank:gambling
+execute as @p run function rank:hotkey
+execute as @p run function rank:memorization
+execute as @p run function rank:parkour
+execute as @p run function rank:portal
+execute as @p run function rank:pvpbot
+execute as @p run function rank:witherfight

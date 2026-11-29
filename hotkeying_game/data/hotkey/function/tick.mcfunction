@@ -1,1 +1,1 @@
-execute as @e[type=minecraft:snowball,tag=!hotkeyused] at @s run function hotkey:snowball
+execute as @e[type=minecraft:egg,tag=!hotkeyused] at @s run function hotkey:egg

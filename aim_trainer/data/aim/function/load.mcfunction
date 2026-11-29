@@ -8,6 +8,8 @@ scoreboard players set #running aim_data 0
 scoreboard players set #ticks aim_data 0
 scoreboard players set #time aim_timer 0
 
+scoreboard players set #best_score aim_data 0
+
 # Create the bossbar
 bossbar add aim:timer {"text":"Time Remaining","color":"yellow"}
 bossbar set aim:timer max 30

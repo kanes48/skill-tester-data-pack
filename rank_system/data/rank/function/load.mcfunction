@@ -1,3 +1,6 @@
+scoreboard objectives add aim_data dummy
+scoreboard objectives add timer_work dummy
+
 # Commands for summoning rank displays (storage for rank_display_ids)
 
 # summon minecraft:text_display 46 69 26 {Tags:["portal_rank_display"],billboard:"fixed",text:{"text":"UNRANKED","color":"gray"},shadow:1b}

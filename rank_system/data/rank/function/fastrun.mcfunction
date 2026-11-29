@@ -22,14 +22,14 @@ execute if score #rank_time timer_work matches 220..239 run data modify entity @
 execute if score #rank_time timer_work matches 240..259 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display,limit=1] text set value {"text":"A","color":"aqua","bold":true}
 execute if score #rank_time timer_work matches 240..259 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display_2,limit=1] text set value {"text":"A","color":"aqua","bold":true}
 
-# B (13–13.95 seconds)
-execute if score #rank_time timer_work matches 260..279 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display,limit=1] text set value {"text":"B","color":"yellow","bold":true}
-execute if score #rank_time timer_work matches 260..279 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display_2,limit=1] text set value {"text":"B","color":"yellow","bold":true}
+# B (13–14.95 seconds)
+execute if score #rank_time timer_work matches 260..299 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display,limit=1] text set value {"text":"B","color":"yellow","bold":true}
+execute if score #rank_time timer_work matches 260..299 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display_2,limit=1] text set value {"text":"B","color":"yellow","bold":true}
 
-# D (14–15.95 seconds)
-execute if score #rank_time timer_work matches 280..319 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display,limit=1] text set value {"text":"D","color":"gold","bold":true}
-execute if score #rank_time timer_work matches 280..319 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display_2,limit=1] text set value {"text":"D","color":"gold","bold":true}
+# D (15–19.95 seconds)
+execute if score #rank_time timer_work matches 300..399 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display,limit=1] text set value {"text":"D","color":"gold","bold":true}
+execute if score #rank_time timer_work matches 300..399 run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display_2,limit=1] text set value {"text":"D","color":"gold","bold":true}
 
-# F (16+ seconds)
-execute if score #rank_time timer_work matches 320.. run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display,limit=1] text set value {"text":"F","color":"red","bold":true}
-execute if score #rank_time timer_work matches 320.. run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display_2,limit=1] text set value {"text":"F","color":"red","bold":true}
+# F (20+ seconds)
+execute if score #rank_time timer_work matches 400.. run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display,limit=1] text set value {"text":"F","color":"red","bold":true}
+execute if score #rank_time timer_work matches 400.. run data modify entity @e[type=minecraft:text_display,tag=fast_run_rank_display_2,limit=1] text set value {"text":"F","color":"red","bold":true}

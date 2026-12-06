@@ -19,7 +19,7 @@ gamerule fall_damage true
 execute as @p run function endfight:endcrystal
 
 # Give end kit
-execute in minecraft:overworld as @p run function kit:give/end
+execute as @p at @s in minecraft:overworld run function kit:give/end
 
 # Start the end_fight timer
 execute as @p run function skilltester:timer/start {id:"endfight"}

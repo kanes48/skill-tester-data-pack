@@ -21,6 +21,12 @@ execute if score #roll coin matches 1 run data merge entity f2fdb194-f576-42c5-8
 execute if score #prediction coin = #roll coin run scoreboard players add #streak coin 1
 execute unless score #prediction coin = #roll coin run scoreboard players set #streak coin 0
 
+# Double money when prediction is correct
+execute if score #prediction coin = #roll coin run scoreboard players operation #money coin *= #money_multiplier coin
+
+# Reset money when prediction is wrong
+execute unless score #prediction coin = #roll coin run scoreboard players set #money coin 1
+
 # Check for new highest streak
 execute if score #streak coin > #best_streak coin run title @a title {"text":"NEW HIGHEST STREAK!","color":"gold","bold":true}
 execute if score #streak coin > #best_streak coin run title @a subtitle [{"text":"Streak: ","color":"yellow"},{"score":{"name":"#streak","objective":"coin"},"color":"green","bold":true}]
@@ -30,6 +36,9 @@ execute if score #streak coin > #best_streak coin run scoreboard players operati
 
 # Update streak display
 data merge entity 68c5ec29-00e0-4b0a-b664-1d1be88fa036 {text:{"score":{"name":"#streak","objective":"coin"}}}
+
+# Update cash display
+data merge entity 8816861c-5248-4874-9c03-571c16f58357 {text:[{"score":{"name":"#money","objective":"coin"},"color":"dark_purple"},{"text":"$","color":"dark_purple"}]}
 
 execute as @p run function rank:aimtrainer
 execute as @p run function rank:bridge

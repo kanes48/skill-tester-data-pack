@@ -1,5 +1,5 @@
 tag @s add used
-tp @p -27 82 -11 180 20
+tp @p -24.5 82 -13.5 150 20
 
 # Heal player
 effect give @p minecraft:saturation 2 20

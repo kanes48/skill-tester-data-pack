@@ -11,7 +11,7 @@ execute if data storage skilltester:timers best.crafting store result score #ran
 # Determine rank and update display
 execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches ..359 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display,limit=1] text set value {"text":"TAS","color":"dark_purple","bold":true}
 
-execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches 360..399 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display,limit=1] text set value {"text":"S","color":"green","bold":true}
+execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches 360..399 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
 
 execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches 400..459 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display,limit=1] text set value {"text":"A","color":"aqua","bold":true}
 
@@ -24,7 +24,7 @@ execute if data storage skilltester:timers best.crafting if score #rank_time tim
 # Second display
 execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches ..359 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display_2,limit=1] text set value {"text":"TAS","color":"dark_purple","bold":true}
 
-execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches 360..399 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display_2,limit=1] text set value {"text":"S","color":"green","bold":true}
+execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches 360..399 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display_2,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
 
 execute if data storage skilltester:timers best.crafting if score #rank_time timer_work matches 400..459 run data modify entity @e[type=minecraft:text_display,tag=crafting_rank_display_2,limit=1] text set value {"text":"A","color":"aqua","bold":true}
 

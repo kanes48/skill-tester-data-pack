@@ -15,8 +15,8 @@ execute if score #rank_time timer_work matches 1..299 run data modify entity @e[
 execute if score #rank_time timer_work matches 1..299 run data modify entity @e[type=minecraft:text_display,tag=memorization_rank_display_2,limit=1] text set value {"text":"TAS","color":"dark_purple","bold":true}
 
 # S (15–17.95 seconds)
-execute if score #rank_time timer_work matches 300..359 run data modify entity @e[type=minecraft:text_display,tag=memorization_rank_display,limit=1] text set value {"text":"S","color":"green","bold":true}
-execute if score #rank_time timer_work matches 300..359 run data modify entity @e[type=minecraft:text_display,tag=memorization_rank_display_2,limit=1] text set value {"text":"S","color":"green","bold":true}
+execute if score #rank_time timer_work matches 300..359 run data modify entity @e[type=minecraft:text_display,tag=memorization_rank_display,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
+execute if score #rank_time timer_work matches 300..359 run data modify entity @e[type=minecraft:text_display,tag=memorization_rank_display_2,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
 
 # A (18–20.95 seconds)
 execute if score #rank_time timer_work matches 360..419 run data modify entity @e[type=minecraft:text_display,tag=memorization_rank_display,limit=1] text set value {"text":"A","color":"aqua","bold":true}

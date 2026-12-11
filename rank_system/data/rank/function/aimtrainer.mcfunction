@@ -14,8 +14,8 @@ execute if score #rank_score timer_work matches 50.. run data modify entity @e[t
 execute if score #rank_score timer_work matches 50.. run data modify entity @e[type=minecraft:text_display,tag=aim_trainer_rank_display_2,limit=1] text set value {"text":"TAS","color":"dark_purple","bold":true}
 
 # S
-execute if score #rank_score timer_work matches 45..49 run data modify entity @e[type=minecraft:text_display,tag=aim_trainer_rank_display,limit=1] text set value {"text":"S","color":"green","bold":true}
-execute if score #rank_score timer_work matches 45..49 run data modify entity @e[type=minecraft:text_display,tag=aim_trainer_rank_display_2,limit=1] text set value {"text":"S","color":"green","bold":true}
+execute if score #rank_score timer_work matches 45..49 run data modify entity @e[type=minecraft:text_display,tag=aim_trainer_rank_display,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
+execute if score #rank_score timer_work matches 45..49 run data modify entity @e[type=minecraft:text_display,tag=aim_trainer_rank_display_2,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
 
 # A
 execute if score #rank_score timer_work matches 38..44 run data modify entity @e[type=minecraft:text_display,tag=aim_trainer_rank_display,limit=1] text set value {"text":"A","color":"aqua","bold":true}

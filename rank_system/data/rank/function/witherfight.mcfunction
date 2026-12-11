@@ -15,8 +15,8 @@ execute if score #rank_time timer_work matches 1..499 run data modify entity @e[
 execute if score #rank_time timer_work matches 1..499 run data modify entity @e[type=minecraft:text_display,tag=wither_fight_rank_display_2,limit=1] text set value {"text":"TAS","color":"dark_purple","bold":true}
 
 # S (500–599 ticks)
-execute if score #rank_time timer_work matches 500..599 run data modify entity @e[type=minecraft:text_display,tag=wither_fight_rank_display,limit=1] text set value {"text":"S","color":"green","bold":true}
-execute if score #rank_time timer_work matches 500..599 run data modify entity @e[type=minecraft:text_display,tag=wither_fight_rank_display_2,limit=1] text set value {"text":"S","color":"green","bold":true}
+execute if score #rank_time timer_work matches 500..599 run data modify entity @e[type=minecraft:text_display,tag=wither_fight_rank_display,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
+execute if score #rank_time timer_work matches 500..599 run data modify entity @e[type=minecraft:text_display,tag=wither_fight_rank_display_2,limit=1] text set value {"text":"S","color":"dark_green","bold":true}
 
 # A (600–699 ticks)
 execute if score #rank_time timer_work matches 600..699 run data modify entity @e[type=minecraft:text_display,tag=wither_fight_rank_display,limit=1] text set value {"text":"A","color":"aqua","bold":true}
